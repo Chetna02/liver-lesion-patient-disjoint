@@ -66,9 +66,10 @@ earlier ones from `WORK_DIR`.
 | 11 | `limt_prep_jpeg.py` | slices encoded exactly as for LiTS |
 | 12 | `limt_eval_transfer.py` (`--cv`) | zero-shot transfer of the LiTS models |
 | 13 | `limt_ensemble_eval.py` | slice-level AUC of the 5-fold ensemble |
-| 14 | `limt_finetune_seeded.py` | 5-fold fine-tuning on LiMT (calls `limt_finetune.py`) |
-| 15 | `limt_ablation.py` | ImageNet-only and pooled LiTS+LiMT training |
-| 16 | `limt_lesion_breakdown.py` | sensitivity per lesion type |
+| 14 | `cam_figure_limt.py` | LiMT saliency panel for the figure |
+| 15 | `limt_finetune_seeded.py` | 5-fold fine-tuning on LiMT (calls `limt_finetune.py`) |
+| 16 | `limt_ablation.py` | ImageNet-only and pooled LiTS+LiMT training |
+| 17 | `limt_lesion_breakdown.py` | sensitivity per lesion type |
 
 **Statistics**
 
